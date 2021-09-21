@@ -7,3 +7,7 @@
 `https://chakra-ui.com/`
 
 `https://react-slick.neostack.com/`
+
+`https://styled-components.com/`
+
+`https://semantic-ui.com/`
